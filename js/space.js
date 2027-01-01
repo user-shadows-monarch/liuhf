@@ -147,7 +147,7 @@
     const pad = buildPad(); S.pad = pad; S.padChunks = G.uploadChunks(gl, pad.b.chunks()); S.padCas = casChunks(gl, pad.b);
     setText('Building the Moon…'); await tick();
     const moon = buildMoon(); S.moonChunks = G.uploadChunks(gl, moon.b.chunks()); S.moonCas = casChunks(gl, moon.b);
-    const ship = buildShip(); S.shipChunks = G.uploadChunks(gl, ship.body.chunks()); S.shipCas = casChunks(gl, ship.body); S.doorChunks = G.uploadChunks(gl, ship.door.chunks());
+    const ship = await window.loadShip('assets/avatar/rocket.glb').catch(e => { console.warn(e); return buildShip(); }); S.shipChunks = G.uploadChunks(gl, ship.body.chunks()); S.shipCas = casChunks(gl, ship.body); S.doorChunks = G.uploadChunks(gl, ship.door.chunks());
     setText('Meeting the crew…'); await tick();
     const wc = S.C.world || {}, sc = S.C.space || {}, ga = wc.avatar || {}, na = sc.npc || {};
     const girl = await window.Avatar.load(ga.file || 'assets/avatar/girl.glb', gl, { tints: ga.tints, height: ga.height });
