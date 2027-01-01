@@ -1,0 +1,3 @@
+- assets/avatar/girl.glb: Ready Player Me sample "brunette" via met4citizen/TalkingHead, CC BY-NC 4.0 (non-commercial, credit required)
+- assets/avatar/npc.glb: AvatarSDK sample via met4citizen/TalkingHead, non-commercial use
+- assets/space/earth.png: NASA Apollo 17 Blue Marble photo. moon.png: full Moon photo supplied by the repo owner
